@@ -9,4 +9,4 @@ metadata:
   license: MIT
 ---
 
-Call the Skill tool twice, for "grilling" and "domain-modeling".
+Call the Skill tool twice, for "grill" and "domain-modeling".

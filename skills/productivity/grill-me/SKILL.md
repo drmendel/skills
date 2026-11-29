@@ -9,4 +9,4 @@ metadata:
   license: MIT
 ---
 
-Call the Skill tool with "grilling".
+Call the Skill tool with "grill".
