@@ -21,8 +21,8 @@ Most repos have a single context:
 ├── GLOSSARY.md
 ├── docs/
 │   └── adr/
-│       ├── 0001-event-sourced-orders.md
-│       └── 0002-postgres-for-write-model.md
+│       ├── 20260115-0930-event-sourced-orders.md
+│       └── 20260212-1400-postgres-for-write-model.md
 └── src/
 ```
 
