@@ -2,9 +2,10 @@
 name: grill
 description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
 metadata:
-  author: Matt Pocock
-  source: https://github.com/mattpocock/skills
-  source-skill: skills/productivity/grilling
+  author: Mendel Dobondi-Reisz
+  source: https://github.com/drmendel/skills
+  source-skill: skills/productivity/grill
+  based-on: https://github.com/mattpocock/skills
   license: MIT
 ---
 

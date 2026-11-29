@@ -3,9 +3,10 @@ name: setup-drmendel-skills
 description: "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills."
 disable-model-invocation: true
 metadata:
-  author: Matt Pocock
-  source: https://github.com/mattpocock/skills
+  author: Mendel Dobondi-Reisz
+  source: https://github.com/drmendel/skills
   source-skill: skills/engineering/setup-drmendel-skills
+  based-on: https://github.com/mattpocock/skills
   license: MIT
 ---
 
